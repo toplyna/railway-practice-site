@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Рекламний ролик Укрзалізниця</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            text-align: center;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        header {
+            background-color: #005baa;
+            color: white;
+            padding: 15px 0;
+            font-size: 24px;
+        }
+
+        .container {
+            display: flex;
+            flex-grow: 1;
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+
+        .content {
+            flex: 1;
+            margin: 0 20px;
+        }
+
+        .text-block {
+            width: 300px;
+            background-color: #eee;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: left;
+        }
+
+        video {
+            width: 100%;
+            max-width: 600px;
+            margin: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        }
+
+        section {
+            background-color: #fff;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        footer {
+            margin-top: auto;
+            font-size: 14px;
+            color: #666;
+            padding: 15px 0;
+            background-color: #333;
+            color: white;
+        }
+
+        /* ... (решта стилів) ... */
+
+        .colorful-section {
+            background: linear-gradient(135deg, #ff9a9e, #fad0c4, #fbc2eb, #a18cd1);
+            color: #fff;
+            padding: 25px;
+            margin-top: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            animation: fadeIn 1.5s ease;
+        }
+
+        .colorful-section h2 {
+            font-size: 40px;
+            margin-bottom: 15px;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+        }
+
+        .colorful-section p {
+            font-size: 24px;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Стилі для кольорових блоків з текстом */
+        .text-block h3 {
+            color: #005baa; /* Колір заголовку */
+        }
+
+        .text-block a {
+            color: #005baa; /* Колір посилань */
+            text-decoration: none; /* Видаляємо підкреслення */
+        }
+
+        .text-block a:hover {
+            text-decoration: underline; /* Додаємо підкреслення при наведенні */
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    Рекламний ролик Укрзалізниці Рівненщини
+</header>
+
+<div class="container">
+    <div class="text-block">
+        <h3>Приєднуйтесь до нас у соцмережах!</h3>
+        <p>
+            Підписуйтесь на наші сторінки, щоб бути в курсі останніх новин, акцій та спеціальних пропозицій.
+            Діліться своїми враженнями від подорожей з Укрзалізницею!
+        </p>
+        <a href="https://www.facebook.com/Ukrzaliznytsia/?locale=uk_UA" target="_blank">Facebook</a><br>
+        <a href="https://www.instagram.com/ukrainianrailways/" target="_blank">Instagram</a><br>
+        <a href="https://www.tiktok.com/@ukrainian_railways" target="_blank">TikTok</a><br>
+        <a href="https://t.me/s/UkrzalInfo" target="_blank">Telegram</a>
+    </div>
+
+    <div class="content">
+        <section>
+            <h2>Перегляньте наш новий рекламний ролик!</h2>
+            <video controls>
+                <source src="video.mp4" type="video/mp4">
+                Ваш браузер не підтримує відтворення відео.
+            </video>
+            <p>Цей ролик демонструє об'єднаність людей та масштабність роботи Укрзалізниці в Рівненській області, її внесок у розвиток регіону та забезпечення комфорту для пасажирів.</p>
+        </section>
+
+        <section>
+            <h2>Про Укрзалізницю</h2>
+            <p>АТ "Укрзалізниця" — національний перевізник України, що забезпечує безперервне транспортне сполучення. Наша мета — надійність, безпека та комфорт для кожного пасажира і вантажовідправника. Ми працюємо для вас, забезпечуючи зв'язок між містами та регіонами, сприяючи економічному розвитку країни.</p>
+            <p>Укрзалізниця — це не просто транспорт, це частина історії та культури України. Ми пишаємося нашою спадщиною та прагнемо постійно розвиватися, впроваджуючи новітні технології та покращуючи сервіс для наших клієнтів.</p>
+        </section>
+
+        <section class="colorful-section">
+            <h2>Чому обирають Укрзалізницю Рівненщини? </h2>
+            <p>
+                ✔ Надійність, перевірена роками. <br>
+                ✔ Сучасні вагони та комфортні умови для пасажирів. <br>
+                ✔ Професійна команда, що дбає про вашу безпеку. <br>
+                ✔ Постійне вдосконалення сервісів та оновлення рухомого складу. <br>
+                ✔ Широкий спектр послуг для пасажирів та вантажовідправників. <br>
+                ✔ Розгалужена мережа залізничних шляхів по всій області. <br>
+                ✔ Соціальна відповідальність та внесок у розвиток регіону. <br>
+                ✔ Зручний розклад руху поїздів та можливість придбання квитків онлайн. <br>
+                ✔ Індивідуальний підхід до кожного клієнта та врахування його потреб. <br>
+                Обирайте Укрзалізницю для комфортних подорожей та незабутніх моментів!
+                Не забувайте ділитися своїми враженнями в соцмережах та відзначати нас — ми завжди раді бачити ваші емоції
+                Обираючи нас — ви обираєте якість, турботу та комфорт! 
+            </p>
+        </section>
+    </div>
+
+    <div class="text-block">
+        <h3>Контактна інформація</h3>
+        <p>
+            Зв'яжіться з нами за телефоном або електронною поштою, щоб отримати більше інформації про наші послуги.
+        </p>
+        <p>
+            <strong>Телефон:</strong>  0-800-50-3111<br>
+            <strong>Email:</strong> service@uz.gov.ua
+        </p>
+        <p>
+            <strong>Адреса:</strong> м. Рівне, вул. 16 Липня, 17
+        </p>
+    </div>
+</div>
+
+<footer>
+    ©
